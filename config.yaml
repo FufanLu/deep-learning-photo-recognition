@@ -1,0 +1,40 @@
+# Model Configuration
+model:
+  name: "ResNet50"
+  pretrained: true
+  num_classes: 10
+  input_size: [224, 224]
+  dropout: 0.5
+
+# Training Configuration
+training:
+  batch_size: 32
+  epochs: 5
+  learning_rate: 0.001
+  optimizer: "Adam"
+  loss_function: "CrossEntropyLoss"
+  early_stopping_patience: 10
+  
+# Data Augmentation
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_range: 15
+  zoom_range: 0.1
+  brightness_range: [0.8, 1.2]
+  noise: true
+
+# Data Paths
+data:
+  raw_data_path: "data/raw"
+  processed_data_path: "data/processed"
+  augmented_data_path: "data/augmented"
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+
+# Output Paths
+output:
+  model_save_path: "models/"
+  results_path: "results/"
+  logs_path: "logs/"
