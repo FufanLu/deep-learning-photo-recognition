@@ -4,7 +4,11 @@ data/raw/*
 data/processed/*
 data/augmented/*
 models/*.pth
+models/*.pt
 logs/
 results/
 .DS_Store
 .vscode/
+.idea/
+venv/
+ENV/
