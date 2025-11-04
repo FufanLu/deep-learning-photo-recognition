@@ -1,41 +1,10 @@
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-ENV/
-
-# Data (不上传数据集)
 data/raw/*
 data/processed/*
 data/augmented/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/augmented/.gitkeep
-
-# Models (不上传训练好的模型)
 models/*.pth
-models/*.pt
-models/*.onnx
-
-# Logs
 logs/
-*.log
-
-# Results
 results/
-
-# Jupyter
-.ipynb_checkpoints
-
-# IDE
-.vscode/
-.idea/
-*.swp
-
-# OS
 .DS_Store
-Thumbs.db
+.vscode/
